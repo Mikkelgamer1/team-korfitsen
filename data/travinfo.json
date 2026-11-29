@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-28T12:58:13.253Z",
+ "opdateret": "2026-11-29T13:22:23.906Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 258,
+   "starter": 260,
    "sejre": 28,
-   "toer": 28,
-   "treer": 36,
+   "toer": 29,
+   "treer": 37,
    "procent": 11,
-   "praemier": 1286344
+   "praemier": 1293344
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 308,
+   "starter": 310,
    "sejre": 37,
-   "toer": 39,
-   "treer": 44,
+   "toer": 40,
+   "treer": 45,
    "procent": 12,
-   "praemier": 1596215
+   "praemier": 1603215
   },
   {
    "aar": 2025,
@@ -187,10 +187,10 @@
    "foedt": "2020-05-16",
    "far": "Great Challenger (US)",
    "mor": "What A Time",
-   "starter": 28,
-   "placeringer": "2-6-7",
-   "praemier": 93950,
-   "rekord": "24,9k 16,0m 14,7ak 15,0am 19,9al"
+   "starter": 29,
+   "placeringer": "2-7-7",
+   "praemier": 97950,
+   "rekord": "24,9k 16,0m 14,2ak 15,0am 19,9al"
   },
   {
    "id": 654218,
@@ -239,9 +239,9 @@
    "foedt": "2022-06-10",
    "far": "Gentle Tilly (SE)",
    "mor": "Saxwill Money",
-   "starter": 17,
-   "placeringer": "1-0-1",
-   "praemier": 18750,
+   "starter": 18,
+   "placeringer": "1-0-2",
+   "praemier": 21750,
    "rekord": "18,9m *15,4ak 17,9am"
   },
   {
@@ -727,6 +727,30 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838450-649481",
+   "dato": "2026-11-28",
+   "bane": "Ål",
+   "loeb": 6,
+   "hestId": 649481,
+   "hest": "Just Time",
+   "placering": "2",
+   "tid": "14,2a",
+   "distance": 1640,
+   "praemie": 4000
+  },
+  {
+   "id": "838449-654089",
+   "dato": "2026-11-28",
+   "bane": "Ål",
+   "loeb": 4,
+   "hestId": 654089,
+   "hest": "Lisbeth M",
+   "placering": "3",
+   "tid": "18,9a",
+   "distance": 2140,
+   "praemie": 3000
+  },
   {
    "id": "838443-662079",
    "dato": "2026-11-27",
@@ -4461,38 +4485,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-11-28",
-   "bane": "Ål",
-   "loeb": 4,
-   "hestId": 654089,
-   "hest": "Lisbeth M",
-   "kusk": "Nicklas Korfitsen"
-  },
-  {
-   "dato": "2026-11-28",
-   "bane": "Ål",
-   "loeb": 6,
-   "hestId": 649481,
-   "hest": "Just Time",
-   "kusk": "Nicklas Korfitsen"
-  },
-  {
-   "dato": "2026-11-28",
-   "bane": "Ål",
-   "loeb": 91,
-   "hestId": 658769,
-   "hest": "Netflix",
-   "kusk": "Mads Henriksen"
-  },
-  {
-   "dato": "2026-11-28",
-   "bane": "Ål",
-   "loeb": 91,
-   "hestId": 658812,
-   "hest": "New Born Vang",
-   "kusk": "Nicklas Korfitsen"
-  },
   {
    "dato": "2026-11-30",
    "bane": "Sk",
