@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-29T13:22:23.906Z",
+ "opdateret": "2026-11-30T15:24:36.234Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -1004,18 +1004,6 @@
    "praemie": 2500
   },
   {
-   "id": "838076-654089",
-   "dato": "2026-11-02",
-   "bane": "Ål",
-   "loeb": 1,
-   "hestId": 654089,
-   "hest": "Lisbeth M",
-   "placering": "0",
-   "tid": "17,9a",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "838076-656722",
    "dato": "2026-11-02",
    "bane": "Ål",
@@ -1026,6 +1014,18 @@
    "tid": "17,4a",
    "distance": 2140,
    "praemie": 10000
+  },
+  {
+   "id": "838076-654089",
+   "dato": "2026-11-02",
+   "bane": "Ål",
+   "loeb": 1,
+   "hestId": 654089,
+   "hest": "Lisbeth M",
+   "placering": "0",
+   "tid": "17,9a",
+   "distance": 2140,
+   "praemie": 0
   },
   {
    "id": "838164-657241",
@@ -1160,18 +1160,6 @@
    "praemie": 2500
   },
   {
-   "id": "837861-654579",
-   "dato": "2026-10-16",
-   "bane": "Ål",
-   "loeb": 4,
-   "hestId": 654579,
-   "hest": "Level Up",
-   "placering": "0",
-   "tid": "16,3a",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "837861-649115",
    "dato": "2026-10-16",
    "bane": "Ål",
@@ -1182,6 +1170,18 @@
    "tid": "15,9a",
    "distance": 2140,
    "praemie": 5000
+  },
+  {
+   "id": "837861-654579",
+   "dato": "2026-10-16",
+   "bane": "Ål",
+   "loeb": 4,
+   "hestId": 654579,
+   "hest": "Level Up",
+   "placering": "0",
+   "tid": "16,3a",
+   "distance": 2140,
+   "praemie": 0
   },
   {
    "id": "837853-656722",
@@ -1364,18 +1364,6 @@
    "praemie": 10000
   },
   {
-   "id": "837531-661209",
-   "dato": "2026-10-01",
-   "bane": "Ål",
-   "loeb": 6,
-   "hestId": 661209,
-   "hest": "Always Be Thyself (SE)",
-   "placering": "0",
-   "tid": "19,1g",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "837531-654579",
    "dato": "2026-10-01",
    "bane": "Ål",
@@ -1384,6 +1372,18 @@
    "hest": "Level Up",
    "placering": "d",
    "tid": "g",
+   "distance": 2140,
+   "praemie": 0
+  },
+  {
+   "id": "837531-661209",
+   "dato": "2026-10-01",
+   "bane": "Ål",
+   "loeb": 6,
+   "hestId": 661209,
+   "hest": "Always Be Thyself (SE)",
+   "placering": "0",
+   "tid": "19,1g",
    "distance": 2140,
    "praemie": 0
   },
@@ -1520,18 +1520,6 @@
    "praemie": 5000
   },
   {
-   "id": "837340-661209",
-   "dato": "2026-09-18",
-   "bane": "Ål",
-   "loeb": 7,
-   "hestId": 661209,
-   "hest": "Always Be Thyself (SE)",
-   "placering": "0",
-   "tid": "20,1",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "837340-654579",
    "dato": "2026-09-18",
    "bane": "Ål",
@@ -1542,6 +1530,18 @@
    "tid": "18,7",
    "distance": 2140,
    "praemie": 10000
+  },
+  {
+   "id": "837340-661209",
+   "dato": "2026-09-18",
+   "bane": "Ål",
+   "loeb": 7,
+   "hestId": 661209,
+   "hest": "Always Be Thyself (SE)",
+   "placering": "0",
+   "tid": "20,1",
+   "distance": 2140,
+   "praemie": 0
   },
   {
    "id": "837338-654219",
@@ -1640,18 +1640,6 @@
    "praemie": 500
   },
   {
-   "id": "837122-654579",
-   "dato": "2026-09-05",
-   "bane": "Ål",
-   "loeb": 2,
-   "hestId": 654579,
-   "hest": "Level Up",
-   "placering": "5",
-   "tid": "16,9a",
-   "distance": 2140,
-   "praemie": 2000
-  },
-  {
    "id": "837122-655672",
    "dato": "2026-09-05",
    "bane": "Ål",
@@ -1674,6 +1662,18 @@
    "tid": "16,4a",
    "distance": 2140,
    "praemie": 10000
+  },
+  {
+   "id": "837122-654579",
+   "dato": "2026-09-05",
+   "bane": "Ål",
+   "loeb": 2,
+   "hestId": 654579,
+   "hest": "Level Up",
+   "placering": "5",
+   "tid": "16,9a",
+   "distance": 2140,
+   "praemie": 2000
   },
   {
    "id": "837117-662079",
@@ -1820,18 +1820,6 @@
    "praemie": 10000
   },
   {
-   "id": "836630-660372",
-   "dato": "2026-08-13",
-   "bane": "Ål",
-   "loeb": 7,
-   "hestId": 660372,
-   "hest": "Magic Act",
-   "placering": "0",
-   "tid": "21,4g",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "836630-653665",
    "dato": "2026-08-13",
    "bane": "Ål",
@@ -1841,6 +1829,18 @@
    "placering": "0",
    "tid": "22,9g",
    "distance": 2160,
+   "praemie": 0
+  },
+  {
+   "id": "836630-660372",
+   "dato": "2026-08-13",
+   "bane": "Ål",
+   "loeb": 7,
+   "hestId": 660372,
+   "hest": "Magic Act",
+   "placering": "0",
+   "tid": "21,4g",
+   "distance": 2140,
    "praemie": 0
   },
   {
@@ -2168,18 +2168,6 @@
    "praemie": 3500
   },
   {
-   "id": "835860-653672",
-   "dato": "2026-07-09",
-   "bane": "Ål",
-   "loeb": 3,
-   "hestId": 653672,
-   "hest": "Lafayette",
-   "placering": "0",
-   "tid": "14,5a",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "835860-649115",
    "dato": "2026-07-09",
    "bane": "Ål",
@@ -2188,6 +2176,18 @@
    "hest": "I'm Vici",
    "placering": "0",
    "tid": "14,8a",
+   "distance": 2140,
+   "praemie": 0
+  },
+  {
+   "id": "835860-653672",
+   "dato": "2026-07-09",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 653672,
+   "hest": "Lafayette",
+   "placering": "0",
+   "tid": "14,5a",
    "distance": 2140,
    "praemie": 0
   },
@@ -2420,18 +2420,6 @@
    "praemie": 0
   },
   {
-   "id": "835404-656437",
-   "dato": "2026-06-12",
-   "bane": "Ål",
-   "loeb": 1,
-   "hestId": 656437,
-   "hest": "Miss Kiss",
-   "placering": "0",
-   "tid": "19,1a",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "835404-656722",
    "dato": "2026-06-12",
    "bane": "Ål",
@@ -2442,6 +2430,18 @@
    "tid": "17,3a",
    "distance": 2140,
    "praemie": 3500
+  },
+  {
+   "id": "835404-656437",
+   "dato": "2026-06-12",
+   "bane": "Ål",
+   "loeb": 1,
+   "hestId": 656437,
+   "hest": "Miss Kiss",
+   "placering": "0",
+   "tid": "19,1a",
+   "distance": 2140,
+   "praemie": 0
   },
   {
    "id": "835376-651683",
@@ -2492,16 +2492,16 @@
    "praemie": 2000
   },
   {
-   "id": "835259-654218",
+   "id": "835259-654579",
    "dato": "2026-06-04",
    "bane": "År",
    "loeb": 8,
-   "hestId": 654218,
-   "hest": "Lady Trize",
-   "placering": "4",
-   "tid": "16,2a",
+   "hestId": 654579,
+   "hest": "Level Up",
+   "placering": "0",
+   "tid": "17,0a",
    "distance": 1800,
-   "praemie": 3000
+   "praemie": 0
   },
   {
    "id": "835259-654575",
@@ -2516,16 +2516,16 @@
    "praemie": 0
   },
   {
-   "id": "835259-654579",
+   "id": "835259-654218",
    "dato": "2026-06-04",
    "bane": "År",
    "loeb": 8,
-   "hestId": 654579,
-   "hest": "Level Up",
-   "placering": "0",
-   "tid": "17,0a",
+   "hestId": 654218,
+   "hest": "Lady Trize",
+   "placering": "4",
+   "tid": "16,2a",
    "distance": 1800,
-   "praemie": 0
+   "praemie": 3000
   },
   {
    "id": "835271-649481",
@@ -2600,18 +2600,6 @@
    "praemie": 0
   },
   {
-   "id": "835277-656860",
-   "dato": "2026-06-03",
-   "bane": "Ål",
-   "loeb": 3,
-   "hestId": 656860,
-   "hest": "Eileen Edwards (SE)",
-   "placering": "5",
-   "tid": "16,3a",
-   "distance": 2140,
-   "praemie": 2000
-  },
-  {
    "id": "835277-649115",
    "dato": "2026-06-03",
    "bane": "Ål",
@@ -2622,6 +2610,18 @@
    "tid": "16,4ag",
    "distance": 2140,
    "praemie": 0
+  },
+  {
+   "id": "835277-656860",
+   "dato": "2026-06-03",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 656860,
+   "hest": "Eileen Edwards (SE)",
+   "placering": "5",
+   "tid": "16,3a",
+   "distance": 2140,
+   "praemie": 2000
   },
   {
    "id": "835190-656724",
@@ -2972,18 +2972,6 @@
    "praemie": 15000
   },
   {
-   "id": "834492-649115",
-   "dato": "2026-05-01",
-   "bane": "Ål",
-   "loeb": 3,
-   "hestId": 649115,
-   "hest": "I'm Vici",
-   "placering": "1",
-   "tid": "15,4a",
-   "distance": 2140,
-   "praemie": 10000
-  },
-  {
    "id": "834492-649481",
    "dato": "2026-05-01",
    "bane": "Ål",
@@ -2994,6 +2982,18 @@
    "tid": "15,7a",
    "distance": 2140,
    "praemie": 5000
+  },
+  {
+   "id": "834492-649115",
+   "dato": "2026-05-01",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 649115,
+   "hest": "I'm Vici",
+   "placering": "1",
+   "tid": "15,4a",
+   "distance": 2140,
+   "praemie": 10000
   },
   {
    "id": "834488-656724",
@@ -3128,18 +3128,6 @@
    "praemie": 10000
   },
   {
-   "id": "834108-656762",
-   "dato": "2026-04-16",
-   "bane": "Ål",
-   "loeb": 5,
-   "hestId": 656762,
-   "hest": "Madame X",
-   "placering": "0",
-   "tid": "18,7a",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "834108-656433",
    "dato": "2026-04-16",
    "bane": "Ål",
@@ -3148,6 +3136,18 @@
    "hest": "Mustang Kini",
    "placering": "d",
    "tid": "ga",
+   "distance": 2140,
+   "praemie": 0
+  },
+  {
+   "id": "834108-656762",
+   "dato": "2026-04-16",
+   "bane": "Ål",
+   "loeb": 5,
+   "hestId": 656762,
+   "hest": "Madame X",
+   "placering": "0",
+   "tid": "18,7a",
    "distance": 2140,
    "praemie": 0
   },
@@ -3224,18 +3224,6 @@
    "praemie": 5000
   },
   {
-   "id": "833961-660372",
-   "dato": "2026-04-06",
-   "bane": "Ål",
-   "loeb": 1,
-   "hestId": 660372,
-   "hest": "Magic Act",
-   "placering": "0",
-   "tid": "21,9g",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "833961-656534",
    "dato": "2026-04-06",
    "bane": "Ål",
@@ -3244,6 +3232,18 @@
    "hest": "Malik",
    "placering": "0",
    "tid": "21,8g",
+   "distance": 2140,
+   "praemie": 0
+  },
+  {
+   "id": "833961-660372",
+   "dato": "2026-04-06",
+   "bane": "Ål",
+   "loeb": 1,
+   "hestId": 660372,
+   "hest": "Magic Act",
+   "placering": "0",
+   "tid": "21,9g",
    "distance": 2140,
    "praemie": 0
   },
@@ -3332,18 +3332,6 @@
    "praemie": 1500
   },
   {
-   "id": "833857-649115",
-   "dato": "2026-03-30",
-   "bane": "Ål",
-   "loeb": 4,
-   "hestId": 649115,
-   "hest": "I'm Vici",
-   "placering": "0",
-   "tid": "17,9ag",
-   "distance": 2140,
-   "praemie": 0
-  },
-  {
    "id": "833857-649481",
    "dato": "2026-03-30",
    "bane": "Ål",
@@ -3354,6 +3342,18 @@
    "tid": "16,4a",
    "distance": 2140,
    "praemie": 5000
+  },
+  {
+   "id": "833857-649115",
+   "dato": "2026-03-30",
+   "bane": "Ål",
+   "loeb": 4,
+   "hestId": 649115,
+   "hest": "I'm Vici",
+   "placering": "0",
+   "tid": "17,9ag",
+   "distance": 2140,
+   "praemie": 0
   },
   {
    "id": "833856-654219",
@@ -3716,18 +3716,6 @@
    "praemie": 2500
   },
   {
-   "id": "833105-649941",
-   "dato": "2026-01-19",
-   "bane": "Ål",
-   "loeb": 3,
-   "hestId": 649941,
-   "hest": "Ib",
-   "placering": "1",
-   "tid": "14,9a",
-   "distance": 2140,
-   "praemie": 15000
-  },
-  {
    "id": "833105-644571",
    "dato": "2026-01-19",
    "bane": "Ål",
@@ -3738,6 +3726,18 @@
    "tid": "ga",
    "distance": 2140,
    "praemie": 0
+  },
+  {
+   "id": "833105-649941",
+   "dato": "2026-01-19",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 649941,
+   "hest": "Ib",
+   "placering": "1",
+   "tid": "14,9a",
+   "distance": 2140,
+   "praemie": 15000
   },
   {
    "id": "833098-655672",
@@ -3824,18 +3824,6 @@
    "praemie": 0
   },
   {
-   "id": "832999-655672",
-   "dato": "2026-01-03",
-   "bane": "Ål",
-   "loeb": 3,
-   "hestId": 655672,
-   "hest": "Mary Jane Kelly (SE)",
-   "placering": "d",
-   "tid": "g4a",
-   "distance": 1640,
-   "praemie": 0
-  },
-  {
    "id": "832999-649115",
    "dato": "2026-01-03",
    "bane": "Ål",
@@ -3846,6 +3834,18 @@
    "tid": "16,3a",
    "distance": 1640,
    "praemie": 3500
+  },
+  {
+   "id": "832999-655672",
+   "dato": "2026-01-03",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 655672,
+   "hest": "Mary Jane Kelly (SE)",
+   "placering": "d",
+   "tid": "g4a",
+   "distance": 1640,
+   "praemie": 0
   },
   {
    "id": "832924-660272",
@@ -3920,18 +3920,6 @@
    "praemie": 3000
   },
   {
-   "id": "832947-654749",
-   "dato": "2025-12-29",
-   "bane": "Sk",
-   "loeb": 6,
-   "hestId": 654749,
-   "hest": "Thewinnertakeitall (US)",
-   "placering": "6",
-   "tid": "14,6a",
-   "distance": 2060,
-   "praemie": 3000
-  },
-  {
    "id": "832947-648097",
    "dato": "2025-12-29",
    "bane": "Sk",
@@ -3942,6 +3930,18 @@
    "tid": "13,5a",
    "distance": 2060,
    "praemie": 25000
+  },
+  {
+   "id": "832947-654749",
+   "dato": "2025-12-29",
+   "bane": "Sk",
+   "loeb": 6,
+   "hestId": 654749,
+   "hest": "Thewinnertakeitall (US)",
+   "placering": "6",
+   "tid": "14,6a",
+   "distance": 2060,
+   "praemie": 3000
   },
   {
    "id": "832921-656187",
@@ -4491,6 +4491,14 @@
    "loeb": 6,
    "hestId": 659623,
    "hest": "Magnificent Sisu (SE)",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-05",
+   "bane": "Åb",
+   "loeb": 5,
+   "hestId": 648097,
+   "hest": "Jane Hall (SE)",
    "kusk": "Nicklas Korfitsen"
   }
  ]
