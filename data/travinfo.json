@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-11-30T15:24:36.234Z",
+ "opdateret": "2026-12-01T22:36:50.622Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 260,
-   "sejre": 28,
+   "starter": 261,
+   "sejre": 29,
    "toer": 29,
    "treer": 37,
    "procent": 11,
-   "praemier": 1293344
+   "praemier": 1303344
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 310,
-   "sejre": 37,
+   "starter": 311,
+   "sejre": 38,
    "toer": 40,
    "treer": 45,
    "procent": 12,
-   "praemier": 1603215
+   "praemier": 1613215
   },
   {
    "aar": 2025,
@@ -317,9 +317,9 @@
    "foedt": "2022-04-09",
    "far": "Walner (CA)",
    "mor": "Fabulous Sisu (NO)",
-   "starter": 24,
-   "placeringer": "3-8-2",
-   "praemier": 261839,
+   "starter": 25,
+   "placeringer": "4-8-2",
+   "praemier": 271839,
    "rekord": "14,4m 12,4ak 13,0am"
   },
   {
@@ -727,6 +727,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838465-659623",
+   "dato": "2026-11-30",
+   "bane": "Sk",
+   "loeb": 6,
+   "hestId": 659623,
+   "hest": "Magnificent Sisu (SE)",
+   "placering": "1",
+   "tid": "15,8a",
+   "distance": 2060,
+   "praemie": 10000
+  },
   {
    "id": "838450-649481",
    "dato": "2026-11-28",
@@ -4486,12 +4498,12 @@
  ],
  "kommende": [
   {
-   "dato": "2026-11-30",
-   "bane": "Sk",
-   "loeb": 6,
-   "hestId": 659623,
-   "hest": "Magnificent Sisu (SE)",
-   "kusk": "Nicklas Korfitsen"
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 660372,
+   "hest": "Magic Act",
+   "kusk": "Mads Henriksen"
   },
   {
    "dato": "2026-12-05",
@@ -4499,6 +4511,46 @@
    "loeb": 5,
    "hestId": 648097,
    "hest": "Jane Hall (SE)",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 649115,
+   "hest": "I'm Vici",
+   "kusk": "Casper M. Nielsen"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 653598,
+   "hest": "Lucky Choice",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 5,
+   "hestId": 658109,
+   "hest": "Numberone Kyvsgård",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 9,
+   "hestId": 661209,
+   "hest": "Always Be Thyself (SE)",
+   "kusk": "Sofie Ellemann"
+  },
+  {
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 91,
+   "hestId": 658813,
+   "hest": "Nu Vang",
    "kusk": "Nicklas Korfitsen"
   }
  ]
