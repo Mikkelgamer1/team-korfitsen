@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-05T13:19:04.667Z",
+ "opdateret": "2026-12-06T13:28:08.179Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 261,
+   "starter": 262,
    "sejre": 29,
    "toer": 29,
    "treer": 37,
    "procent": 11,
-   "praemier": 1303344
+   "praemier": 1305344
   },
   {
    "aar": 2025,
@@ -291,10 +291,10 @@
    "foedt": "2023-03-14",
    "far": "Galius (FR)",
    "mor": "Face My Act (NO)",
-   "starter": 7,
+   "starter": 8,
    "placeringer": "1-1-0",
-   "praemier": 16000,
-   "rekord": "*19,7k 19,7m 19,9am"
+   "praemier": 18000,
+   "rekord": "*19,7k 19,7m 17,6ak 19,9am"
   },
   {
    "id": 656722,
@@ -727,6 +727,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838566-660372",
+   "dato": "2026-12-05",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 660372,
+   "hest": "Magic Act",
+   "placering": "5",
+   "tid": "17,6a",
+   "distance": 1800,
+   "praemie": 2000
+  },
   {
    "id": "838465-659623",
    "dato": "2026-11-30",
@@ -4497,22 +4509,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-05",
-   "bane": "År",
-   "loeb": 4,
-   "hestId": 660372,
-   "hest": "Magic Act",
-   "kusk": "Mads Henriksen"
-  },
-  {
-   "dato": "2026-12-05",
-   "bane": "Åb",
-   "loeb": 5,
-   "hestId": 648097,
-   "hest": "Jane Hall (SE)",
-   "kusk": "Nicklas Korfitsen"
-  },
   {
    "dato": "2026-12-07",
    "bane": "Ål",
