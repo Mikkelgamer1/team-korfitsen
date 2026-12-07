@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-06T13:28:08.179Z",
+ "opdateret": "2026-12-07T15:16:55.878Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 262,
+   "starter": 263,
    "sejre": 29,
    "toer": 29,
    "treer": 37,
    "procent": 11,
-   "praemier": 1305344
+   "praemier": 1307055
   },
   {
    "aar": 2025,
@@ -174,9 +174,9 @@
    "foedt": "2017-04-23",
    "far": "Ens Snapshot (US)",
    "mor": "Erica Hall (SE)",
-   "starter": 91,
+   "starter": 92,
    "placeringer": "20-14-12",
-   "praemier": 981741,
+   "praemier": 983452,
    "rekord": "14,2m 10,9ak 12,0am"
   },
   {
@@ -727,6 +727,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838533-648097",
+   "dato": "2026-12-05",
+   "bane": "Åb",
+   "loeb": 5,
+   "hestId": 648097,
+   "hest": "Jane Hall (SE)",
+   "placering": "0",
+   "tid": "14,3a",
+   "distance": 2140,
+   "praemie": 1711
+  },
   {
    "id": "838566-660372",
    "dato": "2026-12-05",
@@ -4547,6 +4559,14 @@
    "loeb": 91,
    "hestId": 658813,
    "hest": "Nu Vang",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 3,
+   "hestId": 656762,
+   "hest": "Madame X",
    "kusk": "Nicklas Korfitsen"
   }
  ]
