@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-07T15:16:55.878Z",
+ "opdateret": "2026-12-08T15:28:59.716Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 263,
+   "starter": 267,
    "sejre": 29,
    "toer": 29,
    "treer": 37,
    "procent": 11,
-   "praemier": 1307055
+   "praemier": 1311555
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 311,
+   "starter": 315,
    "sejre": 38,
    "toer": 40,
    "treer": 45,
    "procent": 12,
-   "praemier": 1613215
+   "praemier": 1615215
   },
   {
    "aar": 2025,
@@ -109,10 +109,10 @@
    "foedt": "2022-05-03",
    "far": "Southwind Frank (US)",
    "mor": "Vale Capar (IT)",
-   "starter": 23,
+   "starter": 24,
    "placeringer": "0-0-2",
-   "praemier": 52701,
-   "rekord": "17,0m 15,9ak 15,3am"
+   "praemier": 55201,
+   "rekord": "17,0k 17,0m 15,9ak 15,3am"
   },
   {
    "id": 661303,
@@ -161,7 +161,7 @@
    "foedt": "2020-05-14",
    "far": "Orlando Vici (FR)",
    "mor": "Erica Hall (SE)",
-   "starter": 33,
+   "starter": 34,
    "placeringer": "2-4-7",
    "praemier": 69000,
    "rekord": "17,7m 14,8ak 14,8am"
@@ -252,10 +252,10 @@
    "foedt": "2022-05-15",
    "far": "Wishing Stone (US)",
    "mor": "Nightingale Jaycee (DE)",
-   "starter": 16,
+   "starter": 17,
    "placeringer": "2-4-1",
-   "praemier": 69000,
-   "rekord": "20,6m 14,0ak 15,9am 14,8al"
+   "praemier": 71000,
+   "rekord": "20,6m 14,0ak 15,7am 14,8al"
   },
   {
    "id": 654575,
@@ -538,7 +538,7 @@
    "foedt": "2024-05-16",
    "far": "From Above U S (US)",
    "mor": "Vive La France (SE)",
-   "starter": 0,
+   "starter": 1,
    "placeringer": "0-0-0",
    "praemier": 0,
    "rekord": ""
@@ -727,6 +727,54 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838565-661209",
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 9,
+   "hestId": 661209,
+   "hest": "Always Be Thyself (SE)",
+   "placering": "4",
+   "tid": "17,0",
+   "distance": 1600,
+   "praemie": 2500
+  },
+  {
+   "id": "838563-658109",
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 5,
+   "hestId": 658109,
+   "hest": "Numberone Kyvsgård",
+   "placering": "d",
+   "tid": "g",
+   "distance": 2140,
+   "praemie": 0
+  },
+  {
+   "id": "838583-649115",
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 649115,
+   "hest": "I'm Vici",
+   "placering": "d",
+   "tid": "ga",
+   "distance": 2140,
+   "praemie": 0
+  },
+  {
+   "id": "838583-653598",
+   "dato": "2026-12-07",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 653598,
+   "hest": "Lucky Choice",
+   "placering": "5",
+   "tid": "15,7a",
+   "distance": 2140,
+   "praemie": 2000
+  },
   {
    "id": "838533-648097",
    "dato": "2026-12-05",
@@ -4521,46 +4569,6 @@
   }
  ],
  "kommende": [
-  {
-   "dato": "2026-12-07",
-   "bane": "Ål",
-   "loeb": 3,
-   "hestId": 649115,
-   "hest": "I'm Vici",
-   "kusk": "Casper M. Nielsen"
-  },
-  {
-   "dato": "2026-12-07",
-   "bane": "Ål",
-   "loeb": 3,
-   "hestId": 653598,
-   "hest": "Lucky Choice",
-   "kusk": "Nicklas Korfitsen"
-  },
-  {
-   "dato": "2026-12-07",
-   "bane": "Ål",
-   "loeb": 5,
-   "hestId": 658109,
-   "hest": "Numberone Kyvsgård",
-   "kusk": "Nicklas Korfitsen"
-  },
-  {
-   "dato": "2026-12-07",
-   "bane": "Ål",
-   "loeb": 9,
-   "hestId": 661209,
-   "hest": "Always Be Thyself (SE)",
-   "kusk": "Sofie Ellemann"
-  },
-  {
-   "dato": "2026-12-07",
-   "bane": "Ål",
-   "loeb": 91,
-   "hestId": 658813,
-   "hest": "Nu Vang",
-   "kusk": "Nicklas Korfitsen"
-  },
   {
    "dato": "2026-12-11",
    "bane": "Sk",
