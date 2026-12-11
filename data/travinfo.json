@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-10T19:40:08.883Z",
+ "opdateret": "2026-12-11T20:49:51.098Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 267,
-   "sejre": 29,
+   "starter": 268,
+   "sejre": 30,
    "toer": 29,
    "treer": 37,
    "procent": 11,
-   "praemier": 1311555
+   "praemier": 1321555
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 315,
-   "sejre": 38,
+   "starter": 317,
+   "sejre": 39,
    "toer": 40,
    "treer": 45,
    "procent": 12,
-   "praemier": 1615215
+   "praemier": 1627215
   },
   {
    "aar": 2025,
@@ -278,10 +278,10 @@
    "foedt": "2023-05-27",
    "far": "Great Challenger (US)",
    "mor": "Jula Princess (SE)",
-   "starter": 6,
-   "placeringer": "0-1-2",
-   "praemier": 13750,
-   "rekord": "18,4m 19,2ak 17,4am"
+   "starter": 7,
+   "placeringer": "1-1-2",
+   "praemier": 23750,
+   "rekord": "18,4m 19,2ak *16,8am"
   },
   {
    "id": 660372,
@@ -727,6 +727,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838627-656762",
+   "dato": "2026-12-11",
+   "bane": "Sk",
+   "loeb": 3,
+   "hestId": 656762,
+   "hest": "Madame X",
+   "placering": "1",
+   "tid": "16,8a",
+   "distance": 2060,
+   "praemie": 10000
+  },
   {
    "id": "838565-661209",
    "dato": "2026-12-07",
@@ -4568,14 +4580,5 @@
    "praemie": 1100
   }
  ],
- "kommende": [
-  {
-   "dato": "2026-12-11",
-   "bane": "Sk",
-   "loeb": 3,
-   "hestId": 656762,
-   "hest": "Madame X",
-   "kusk": "Nicklas Korfitsen"
-  }
- ]
+ "kommende": []
 }
