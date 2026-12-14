@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-13T19:03:53.996Z",
+ "opdateret": "2026-12-14T20:50:03.759Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -4580,5 +4580,46 @@
    "praemie": 1100
   }
  ],
- "kommende": []
+ "kommende": [
+  {
+   "dato": "2026-12-18",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 653665,
+   "hest": "Leika Time",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-18",
+   "bane": "Ål",
+   "loeb": 4,
+   "hestId": 654089,
+   "hest": "Lisbeth M",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-18",
+   "bane": "Ål",
+   "loeb": 6,
+   "hestId": 649481,
+   "hest": "Just Time",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-18",
+   "bane": "Ål",
+   "loeb": 92,
+   "hestId": 658812,
+   "hest": "New Born Vang",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-19",
+   "bane": "Hd",
+   "loeb": 5,
+   "hestId": 659623,
+   "hest": "Magnificent Sisu (SE)",
+   "kusk": "Nicklas Korfitsen"
+  }
+ ]
 }
