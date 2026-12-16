@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-14T20:50:03.759Z",
+ "opdateret": "2026-12-16T00:21:13.660Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -4606,20 +4606,20 @@
    "kusk": "Nicklas Korfitsen"
   },
   {
-   "dato": "2026-12-18",
-   "bane": "Ål",
-   "loeb": 92,
-   "hestId": 658812,
-   "hest": "New Born Vang",
-   "kusk": "Nicklas Korfitsen"
-  },
-  {
    "dato": "2026-12-19",
    "bane": "Hd",
    "loeb": 5,
    "hestId": 659623,
    "hest": "Magnificent Sisu (SE)",
    "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-19",
+   "bane": "År",
+   "loeb": 2,
+   "hestId": 660372,
+   "hest": "Magic Act",
+   "kusk": "Mads Henriksen"
   }
  ]
 }
