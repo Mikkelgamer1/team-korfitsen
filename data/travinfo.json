@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-17T10:57:10.815Z",
+ "opdateret": "2026-12-18T10:31:44.542Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -4620,6 +4620,22 @@
    "hestId": 660372,
    "hest": "Magic Act",
    "kusk": "Mads Henriksen"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 1,
+   "hestId": 662421,
+   "hest": "Global Heavenly (SE)",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-24",
+   "bane": "Sk",
+   "loeb": 4,
+   "hestId": 649115,
+   "hest": "I'm Vici",
+   "kusk": "Nicklas Korfitsen"
   }
  ]
 }
