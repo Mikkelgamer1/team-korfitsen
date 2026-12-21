@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-20T10:07:21.156Z",
+ "opdateret": "2026-12-21T11:46:58.253Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 272,
+   "starter": 273,
    "sejre": 30,
    "toer": 31,
    "treer": 37,
    "procent": 11,
-   "praemier": 1333555
+   "praemier": 1342794
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 327,
+   "starter": 328,
    "sejre": 41,
    "toer": 42,
    "treer": 46,
    "procent": 13,
-   "praemier": 1661215
+   "praemier": 1670454
   },
   {
    "aar": 2025,
@@ -317,9 +317,9 @@
    "foedt": "2022-04-09",
    "far": "Walner (CA)",
    "mor": "Fabulous Sisu (NO)",
-   "starter": 25,
+   "starter": 26,
    "placeringer": "4-8-2",
-   "praemier": 271839,
+   "praemier": 281078,
    "rekord": "14,4m 12,4ak 13,0am"
   },
   {
@@ -727,6 +727,18 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838665-659623",
+   "dato": "2026-12-19",
+   "bane": "Hd",
+   "loeb": 5,
+   "hestId": 659623,
+   "hest": "Magnificent Sisu (SE)",
+   "placering": "5",
+   "tid": "13,5a",
+   "distance": 2140,
+   "praemie": 9239
+  },
   {
    "id": "838706-660372",
    "dato": "2026-12-19",
