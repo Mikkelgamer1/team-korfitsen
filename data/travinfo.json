@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-21T11:46:58.253Z",
+ "opdateret": "2026-12-22T11:33:58.166Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -425,6 +425,32 @@
    "placeringer": "1-1-1",
    "praemier": 23750,
    "rekord": "19,1m 18,0ak 18,1am"
+  },
+  {
+   "id": 658648,
+   "navn": "Need A Wish",
+   "alder": 2,
+   "koen": "Hoppe",
+   "foedt": "2024-03-26",
+   "far": "Wishing Stone (US)",
+   "mor": "Gabbi",
+   "starter": 0,
+   "placeringer": "0-0-0",
+   "praemier": 0,
+   "rekord": ""
+  },
+  {
+   "id": 658121,
+   "navn": "Nellie",
+   "alder": 2,
+   "koen": "Hoppe",
+   "foedt": "2024-04-30",
+   "far": "Googoo Gaagaa (US)",
+   "mor": "Arcana Cabana (SE)",
+   "starter": 0,
+   "placeringer": "0-0-0",
+   "praemier": 0,
+   "rekord": ""
   },
   {
    "id": 658769,
@@ -4655,6 +4681,78 @@
    "loeb": 4,
    "hestId": 649115,
    "hest": "I'm Vici",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 1,
+   "hestId": 658769,
+   "hest": "Netflix",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 3,
+   "hestId": 656930,
+   "hest": "Mumsi Vang",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 4,
+   "hestId": 659623,
+   "hest": "Magnificent Sisu (SE)",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 5,
+   "hestId": 649481,
+   "hest": "Just Time",
+   "kusk": "Mads Henriksen"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 5,
+   "hestId": 653672,
+   "hest": "Lafayette",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-29",
+   "bane": "Ål",
+   "loeb": 10,
+   "hestId": 648097,
+   "hest": "Jane Hall (SE)",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 1,
+   "hestId": 661209,
+   "hest": "Always Be Thyself (SE)",
+   "kusk": "Sofie Ellemann"
+  },
+  {
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 655727,
+   "hest": "Mon Cheri",
+   "kusk": "Nicklas Korfitsen"
+  },
+  {
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 7,
+   "hestId": 658812,
+   "hest": "New Born Vang",
    "kusk": "Nicklas Korfitsen"
   }
  ]
