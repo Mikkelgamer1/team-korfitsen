@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-24T11:27:47.454Z",
+ "opdateret": "2026-12-25T11:30:46.252Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 330,
+   "starter": 332,
    "sejre": 41,
    "toer": 42,
-   "treer": 46,
+   "treer": 47,
    "procent": 12,
-   "praemier": 1670454
+   "praemier": 1674204
   },
   {
    "aar": 2025,
