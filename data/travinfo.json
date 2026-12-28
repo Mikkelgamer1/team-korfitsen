@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-26T10:58:07.889Z",
+ "opdateret": "2026-12-28T13:03:35.498Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -750,6 +750,19 @@
    "placeringer": "0-0-0",
    "praemier": 0,
    "rekord": ""
+  },
+  {
+   "id": 662585,
+   "navn": "R K Corvette (SE)",
+   "alder": 3,
+   "koen": "Hoppe",
+   "foedt": "2023-05-23",
+   "far": "Maharajah (SE)",
+   "mor": "Thatch Her Face (SE)",
+   "starter": 5,
+   "placeringer": "0-0-0",
+   "praemier": 7804,
+   "rekord": "17,4m"
   }
  ],
  "resultater": [
