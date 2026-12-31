@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-30T11:52:01.432Z",
+ "opdateret": "2026-12-31T12:17:48.044Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -9,12 +9,12 @@
  "traenerStatistik": [
   {
    "aar": 2026,
-   "starter": 280,
+   "starter": 283,
    "sejre": 31,
    "toer": 31,
    "treer": 37,
    "procent": 11,
-   "praemier": 1392794
+   "praemier": 1394794
   },
   {
    "aar": 2025,
@@ -56,12 +56,12 @@
  "kuskStatistik": [
   {
    "aar": 2026,
-   "starter": 338,
+   "starter": 341,
    "sejre": 42,
    "toer": 42,
    "treer": 47,
    "procent": 12,
-   "praemier": 1724204
+   "praemier": 1726204
   },
   {
    "aar": 2025,
@@ -109,7 +109,7 @@
    "foedt": "2022-05-03",
    "far": "Southwind Frank (US)",
    "mor": "Vale Capar (IT)",
-   "starter": 24,
+   "starter": 25,
    "placeringer": "0-0-2",
    "praemier": 55201,
    "rekord": "17,0k 17,0m 15,9ak 15,3am"
@@ -395,7 +395,7 @@
    "foedt": "2023-02-28",
    "far": "Hayden Hanover (US)",
    "mor": "Trevi Dilli",
-   "starter": 10,
+   "starter": 11,
    "placeringer": "3-0-0",
    "praemier": 34000,
    "rekord": "*18,3k 17,7m *15,8ak 17,5am"
@@ -473,10 +473,10 @@
    "foedt": "2024-04-21",
    "far": "Wishing Stone (US)",
    "mor": "Unau (SE)",
-   "starter": 0,
+   "starter": 1,
    "placeringer": "0-0-0",
-   "praemier": 0,
-   "rekord": ""
+   "praemier": 2000,
+   "rekord": "19,4ak"
   },
   {
    "id": 658578,
@@ -766,6 +766,42 @@
   }
  ],
  "resultater": [
+  {
+   "id": "838827-658812",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 7,
+   "hestId": 658812,
+   "hest": "New Born Vang",
+   "placering": "5",
+   "tid": "19,4a",
+   "distance": 1800,
+   "praemie": 2000
+  },
+  {
+   "id": "838834-655727",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 4,
+   "hestId": 655727,
+   "hest": "Mon Cheri",
+   "placering": "0",
+   "tid": "17,9ag",
+   "distance": 1800,
+   "praemie": 0
+  },
+  {
+   "id": "838841-661209",
+   "dato": "2026-12-30",
+   "bane": "År",
+   "loeb": 1,
+   "hestId": 661209,
+   "hest": "Always Be Thyself (SE)",
+   "placering": "0",
+   "tid": "20,3",
+   "distance": 1800,
+   "praemie": 0
+  },
   {
    "id": "838832-648097",
    "dato": "2026-12-29",
@@ -4763,30 +4799,5 @@
    "praemie": 1100
   }
  ],
- "kommende": [
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 1,
-   "hestId": 661209,
-   "hest": "Always Be Thyself (SE)",
-   "kusk": "Sofie Ellemann"
-  },
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 4,
-   "hestId": 655727,
-   "hest": "Mon Cheri",
-   "kusk": "Nicklas Korfitsen"
-  },
-  {
-   "dato": "2026-12-30",
-   "bane": "År",
-   "loeb": 7,
-   "hestId": 658812,
-   "hest": "New Born Vang",
-   "kusk": "Nicklas Korfitsen"
-  }
- ]
+ "kommende": []
 }
