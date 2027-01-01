@@ -1,5 +1,5 @@
 {
- "opdateret": "2026-12-31T12:17:48.044Z",
+ "opdateret": "2027-01-01T12:47:02.647Z",
  "traener": {
   "foedt": 1999,
   "hjemmebane": "Spar Nord Arena Aalborg",
@@ -7,6 +7,15 @@
   "farver": "Grøn/sort/logo"
  },
  "traenerStatistik": [
+  {
+   "aar": 2027,
+   "starter": 0,
+   "sejre": 0,
+   "toer": 0,
+   "treer": 0,
+   "procent": 0,
+   "praemier": 0
+  },
   {
    "aar": 2026,
    "starter": 283,
@@ -42,18 +51,18 @@
    "treer": 0,
    "procent": 0,
    "praemier": 0
-  },
+  }
+ ],
+ "kuskStatistik": [
   {
-   "aar": 2022,
+   "aar": 2027,
    "starter": 0,
    "sejre": 0,
    "toer": 0,
    "treer": 0,
    "procent": 0,
    "praemier": 0
-  }
- ],
- "kuskStatistik": [
+  },
   {
    "aar": 2026,
    "starter": 341,
@@ -89,22 +98,13 @@
    "treer": 29,
    "procent": 17,
    "praemier": 2489257
-  },
-  {
-   "aar": 2022,
-   "starter": 240,
-   "sejre": 39,
-   "toer": 30,
-   "treer": 23,
-   "procent": 16,
-   "praemier": 2179991
   }
  ],
  "heste": [
   {
    "id": 661209,
    "navn": "Always be Thyself (SE)",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hoppe",
    "foedt": "2022-05-03",
    "far": "Southwind Frank (US)",
@@ -117,7 +117,7 @@
   {
    "id": 661303,
    "navn": "Athos Diablo (SE)",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hingst",
    "foedt": "2025-05-13",
    "far": "Calgary Games (SE)",
@@ -130,7 +130,7 @@
   {
    "id": 644571,
    "navn": "Garrido",
-   "alder": 8,
+   "alder": 9,
    "koen": "Vallak",
    "foedt": "2018-04-27",
    "far": "Ready Cash (FR)",
@@ -143,7 +143,7 @@
   {
    "id": 662421,
    "navn": "Global Heavenly (SE)",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-01-30",
    "far": "Face Time Bourbon (FR)",
@@ -156,7 +156,7 @@
   {
    "id": 649115,
    "navn": "I'm Vici",
-   "alder": 6,
+   "alder": 7,
    "koen": "Vallak",
    "foedt": "2020-05-14",
    "far": "Orlando Vici (FR)",
@@ -169,7 +169,7 @@
   {
    "id": 648097,
    "navn": "Jane Hall (SE)",
-   "alder": 9,
+   "alder": 10,
    "koen": "Hoppe",
    "foedt": "2017-04-23",
    "far": "Ens Snapshot (US)",
@@ -182,7 +182,7 @@
   {
    "id": 649481,
    "navn": "Just Time",
-   "alder": 6,
+   "alder": 7,
    "koen": "Hoppe",
    "foedt": "2020-05-16",
    "far": "Great Challenger (US)",
@@ -195,7 +195,7 @@
   {
    "id": 654218,
    "navn": "Lady Trize",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hoppe",
    "foedt": "2022-06-06",
    "far": "Varenne (IT)",
@@ -208,7 +208,7 @@
   {
    "id": 653672,
    "navn": "Lafayette",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hoppe",
    "foedt": "2022-05-22",
    "far": "Ens Snapshot (US)",
@@ -221,7 +221,7 @@
   {
    "id": 653665,
    "navn": "Leika Time",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hoppe",
    "foedt": "2022-04-22",
    "far": "Tobin Kronos (IT)",
@@ -234,7 +234,7 @@
   {
    "id": 654089,
    "navn": "Lisbeth M",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hoppe",
    "foedt": "2022-06-10",
    "far": "Gentle Tilly (SE)",
@@ -247,7 +247,7 @@
   {
    "id": 653598,
    "navn": "Lucky Choice",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hingst",
    "foedt": "2022-05-15",
    "far": "Wishing Stone (US)",
@@ -260,7 +260,7 @@
   {
    "id": 654575,
    "navn": "Luna Vang",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hoppe",
    "foedt": "2022-04-24",
    "far": "Wishing Stone (US)",
@@ -273,7 +273,7 @@
   {
    "id": 656762,
    "navn": "Madame X",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-05-27",
    "far": "Great Challenger (US)",
@@ -286,7 +286,7 @@
   {
    "id": 660372,
    "navn": "Magic Act",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-03-14",
    "far": "Galius (FR)",
@@ -299,7 +299,7 @@
   {
    "id": 656722,
    "navn": "Magne",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-04-24",
    "far": "Donato Hanover (US)",
@@ -312,7 +312,7 @@
   {
    "id": 659623,
    "navn": "Magnificent Sisu (SE)",
-   "alder": 4,
+   "alder": 5,
    "koen": "Vallak",
    "foedt": "2022-04-09",
    "far": "Walner (CA)",
@@ -325,7 +325,7 @@
   {
    "id": 656929,
    "navn": "Marius Vang",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hingst",
    "foedt": "2023-06-20",
    "far": "Maharajah (SE)",
@@ -338,7 +338,7 @@
   {
    "id": 655672,
    "navn": "Mary Jane Kelly (SE)",
-   "alder": 4,
+   "alder": 5,
    "koen": "Hoppe",
    "foedt": "2022-06-09",
    "far": "Cruzado Dela Noche (US)",
@@ -351,7 +351,7 @@
   {
    "id": 656310,
    "navn": "Mind Games",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-06-24",
    "far": "Calgary Games (SE)",
@@ -364,7 +364,7 @@
   {
    "id": 656536,
    "navn": "Mini Party",
-   "alder": 3,
+   "alder": 4,
    "koen": "Vallak",
    "foedt": "2023-06-18",
    "far": "Who's Who (SE)",
@@ -377,7 +377,7 @@
   {
    "id": 655763,
    "navn": "Miss Sunshine",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-04-28",
    "far": "Cruzado Dela Noche (US)",
@@ -390,7 +390,7 @@
   {
    "id": 655727,
    "navn": "Mon Cheri",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-02-28",
    "far": "Hayden Hanover (US)",
@@ -403,7 +403,7 @@
   {
    "id": 657241,
    "navn": "Moor Jeting",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hingst",
    "foedt": "2023-03-20",
    "far": "Calgary Games (SE)",
@@ -416,7 +416,7 @@
   {
    "id": 656930,
    "navn": "Mumsi Vang",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-04-29",
    "far": "Creatine (US)",
@@ -429,7 +429,7 @@
   {
    "id": 658648,
    "navn": "Need A Wish",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hoppe",
    "foedt": "2024-03-26",
    "far": "Wishing Stone (US)",
@@ -442,7 +442,7 @@
   {
    "id": 658121,
    "navn": "Nellie",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hoppe",
    "foedt": "2024-04-30",
    "far": "Googoo Gaagaa (US)",
@@ -455,7 +455,7 @@
   {
    "id": 658769,
    "navn": "Netflix",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-04-28",
    "far": "Nuncio (US)",
@@ -468,7 +468,7 @@
   {
    "id": 658812,
    "navn": "New Born Vang",
-   "alder": 2,
+   "alder": 3,
    "koen": "Vallak",
    "foedt": "2024-04-21",
    "far": "Wishing Stone (US)",
@@ -481,7 +481,7 @@
   {
    "id": 658578,
    "navn": "New Gardenia",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hoppe",
    "foedt": "2024-06-10",
    "far": "Great Challenger (US)",
@@ -494,7 +494,7 @@
   {
    "id": 658811,
    "navn": "Nicklas Vang",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-04-27",
    "far": "Six Pack (US)",
@@ -507,7 +507,7 @@
   {
    "id": 658880,
    "navn": "Nipz",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-06-16",
    "far": "Maharajah (SE)",
@@ -520,7 +520,7 @@
   {
    "id": 658117,
    "navn": "Nock Nock",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-04-28",
    "far": "Campo Bahia (SE)",
@@ -533,7 +533,7 @@
   {
    "id": 658818,
    "navn": "Noel",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hingst",
    "foedt": "2024-05-09",
    "far": "Maharajah (SE)",
@@ -546,7 +546,7 @@
   {
    "id": 658118,
    "navn": "Nora Halbak",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hoppe",
    "foedt": "2024-04-05",
    "far": "Broad Bahn (US)",
@@ -559,7 +559,7 @@
   {
    "id": 658109,
    "navn": "NumberOne Kyvsgård",
-   "alder": 2,
+   "alder": 3,
    "koen": "Vallak",
    "foedt": "2024-05-16",
    "far": "From Above U S (US)",
@@ -572,7 +572,7 @@
   {
    "id": 658813,
    "navn": "Nu Vang",
-   "alder": 2,
+   "alder": 3,
    "koen": "Hoppe",
    "foedt": "2024-05-09",
    "far": "Six Pack (US)",
@@ -585,7 +585,7 @@
   {
    "id": 660635,
    "navn": "Oberst S H",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hingst",
    "foedt": "2025-04-20",
    "far": "Maharajah (SE)",
@@ -598,7 +598,7 @@
   {
    "id": 662079,
    "navn": "Occhio Boko (SE)",
-   "alder": 5,
+   "alder": 6,
    "koen": "Hoppe",
    "foedt": "2021-03-11",
    "far": "Campo Bahia (SE)",
@@ -611,7 +611,7 @@
   {
    "id": 660378,
    "navn": "Oh Land",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hoppe",
    "foedt": "2025-05-11",
    "far": "Fabulous Wood (FR)",
@@ -624,7 +624,7 @@
   {
    "id": 660420,
    "navn": "Oh Land Shadow",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hoppe",
    "foedt": "2025-04-17",
    "far": "Googoo Gaagaa (US)",
@@ -637,7 +637,7 @@
   {
    "id": 660800,
    "navn": "Ohøj Vang",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hingst",
    "foedt": "2025-05-31",
    "far": "Muscle Hill (US)",
@@ -650,7 +650,7 @@
   {
    "id": 660309,
    "navn": "Okay Nock",
-   "alder": 1,
+   "alder": 2,
    "koen": "Vallak",
    "foedt": "2025-06-02",
    "far": "Campo Bahia (SE)",
@@ -663,7 +663,7 @@
   {
    "id": 660310,
    "navn": "Oki Doki Love",
-   "alder": 1,
+   "alder": 2,
    "koen": "Vallak",
    "foedt": "2025-06-05",
    "far": "Campo Bahia (SE)",
@@ -676,7 +676,7 @@
   {
    "id": 660709,
    "navn": "Olga Vang",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hoppe",
    "foedt": "2025-05-10",
    "far": "Six Pack (US)",
@@ -689,7 +689,7 @@
   {
    "id": 660716,
    "navn": "Olympic Contender",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hoppe",
    "foedt": "2025-06-03",
    "far": "Don Fanucci Zet (SE)",
@@ -702,7 +702,7 @@
   {
    "id": 660187,
    "navn": "One More Party",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hingst",
    "foedt": "2025-04-25",
    "far": "Maharajah (SE)",
@@ -715,7 +715,7 @@
   {
    "id": 660714,
    "navn": "On Fire",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hingst",
    "foedt": "2025-04-17",
    "far": "Calgary Games (SE)",
@@ -728,7 +728,7 @@
   {
    "id": 660035,
    "navn": "Oopsididitagain",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hoppe",
    "foedt": "2025-02-17",
    "far": "Bird Parker (FR)",
@@ -741,7 +741,7 @@
   {
    "id": 660308,
    "navn": "Otrize",
-   "alder": 1,
+   "alder": 2,
    "koen": "Hoppe",
    "foedt": "2025-05-17",
    "far": "Varenne (IT)",
@@ -754,7 +754,7 @@
   {
    "id": 662585,
    "navn": "R K Corvette (SE)",
-   "alder": 3,
+   "alder": 4,
    "koen": "Hoppe",
    "foedt": "2023-05-23",
    "far": "Maharajah (SE)",
